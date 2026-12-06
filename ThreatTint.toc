@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: ThreatTint
+## Notes: Farba health baru na nameplatoch podla threatu (3 farby) + percenta na targete. /tt
+## Author: Peto
+## Version: 0.2.1
+## SavedVariables: ThreatTintDB
+
+ThreatTint.lua

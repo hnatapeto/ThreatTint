@@ -1,0 +1,8 @@
+# WoW SavedVariables a lokálne veci
+*.lua.bak
+*.bak
+*.zip
+*.ogg
+Thumbs.db
+desktop.ini
+.DS_Store
